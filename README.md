@@ -38,6 +38,7 @@ npm run dev                  # http://localhost:3000
 | All visible text | `messages/en.json` and `messages/km.json` (keep keys identical) |
 | Solutions and the features each one lists | `src/data/solutions.ts` (text: `solutions.items`, `features`) |
 | Services, values, process, FAQ keys, portfolio, articles | `src/data/content.ts` |
+| "Trusted by" client logos (hidden while empty) | `src/data/clients.ts`, images in `public/images/clients/` |
 | Sample dashboard figures | `src/components/dashboard/dashboard-mock.tsx` |
 | Colours and theme | `src/app/globals.css` |
 | Navigation | `src/config/site.ts` |

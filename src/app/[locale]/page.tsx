@@ -11,6 +11,7 @@ import { ProcessTimeline } from "@/components/sections/process-timeline";
 import { Section, SectionHeading } from "@/components/sections/section";
 import { ServicesGrid } from "@/components/sections/services-grid";
 import { SolutionCards } from "@/components/sections/solutions-grid";
+import { TrustedClients } from "@/components/sections/trusted-clients";
 import { WhyUs } from "@/components/sections/why-us";
 
 export default function HomePage({ params }: { params: Promise<{ locale: string }> }) {
@@ -22,6 +23,7 @@ export default function HomePage({ params }: { params: Promise<{ locale: string 
   return (
     <>
       <Hero />
+      <TrustedClients />
       <Section id="solutions">
         <SectionHeading eyebrow={s("eyebrow")} title={s("title")} text={s("text")} />
         <SolutionCards />
