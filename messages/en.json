@@ -1,0 +1,1883 @@
+{
+  "meta": {
+    "title": "Brotherhood OpsTech | Operational Software Solutions in Cambodia",
+    "description": "Cambodian software company building business management systems, digital transformation and custom software.",
+    "about": "Who we are, our mission, vision and core values.",
+    "services": "Software development, ERP implementation, automation, cloud and IT support services.",
+    "solutions": "Business systems for currency exchange, hospitality, retail, pharmacy, e-commerce, logistics and inventory.",
+    "portfolio": "Sample projects showing the kind of systems we build.",
+    "insights": "Practical articles on choosing and running business software.",
+    "contact": "Contact Brotherhood OpsTech about your software project.",
+    "demo": "Request a free demonstration of our business software."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "solutions": "Solutions",
+    "portfolio": "Portfolio",
+    "insights": "Insights",
+    "contact": "Contact Us",
+    "demo": "Request a Demo",
+    "menu": "Open menu",
+    "close": "Close menu",
+    "theme": "Toggle light or dark mode",
+    "language": "Language",
+    "skip": "Skip to content",
+    "allSolutions": "View all solutions",
+    "megaTitle": "Software for the way you operate",
+    "megaText": "Choose a system, or ask us to build one around your business.",
+    "main": "Main navigation"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "requestDemo": "Request Demo",
+    "viewDetails": "View Details",
+    "keyFeatures": "Key features",
+    "benefits": "Business benefits",
+    "comingSoon": "Coming soon",
+    "sampleData": "Sample data for illustration",
+    "home": "Home",
+    "close": "Close",
+    "quickActions": "Quick actions",
+    "email": "Email",
+    "phone": "Phone",
+    "country": "Cambodia",
+    "scrollTop": "Scroll to top",
+    "telegram": "Chat with us on Telegram",
+    "loading": "Loading",
+    "backTo": "Back to {page}"
+  },
+  "hero": {
+    "eyebrow": "Operational Software Solutions · Cambodia",
+    "title": "Powering Business Through <hl>Technology</hl>",
+    "description": "Transform your business operations with intelligent software solutions designed to simplify processes, improve efficiency, and accelerate growth.",
+    "explore": "Explore Our Solutions",
+    "demo": "Request a Free Demo",
+    "points": [
+      "English and Khmer",
+      "USD and KHR",
+      "Built around your workflow"
+    ]
+  },
+  "dashboard": {
+    "title": "Business overview",
+    "week": "Week",
+    "month": "Month",
+    "range": "Chart range",
+    "revenue": "Revenue",
+    "sales": "Sales analytics",
+    "inventory": "Inventory overview",
+    "orders": "Orders",
+    "customers": "Customers",
+    "lowStock": "Low stock",
+    "inStock": "In stock",
+    "reorder": "Reorder",
+    "profit": "Gross profit",
+    "preview": "Dashboard preview: {name}",
+    "notifySale": "New sale recorded",
+    "notifyStock": "Stock alert: reorder soon",
+    "notifyReport": "Daily report sent to Telegram",
+    "categories": [
+      "Beverages",
+      "Groceries",
+      "Household",
+      "Other"
+    ],
+    "variants": {
+      "exchange": {
+        "name": "Currency Exchange",
+        "kpis": [
+          "Today's volume",
+          "Transactions",
+          "USD/KHR rate"
+        ],
+        "chart": "Exchange volume",
+        "list": "Latest transactions",
+        "rows": [
+          "Buy USD",
+          "Sell THB",
+          "Buy KHR"
+        ],
+        "menu": [
+          "Counter",
+          "Rates",
+          "Cash",
+          "Reports"
+        ]
+      },
+      "restaurant": {
+        "name": "Restaurant Management",
+        "kpis": [
+          "Sales today",
+          "Open tables",
+          "Kitchen tickets"
+        ],
+        "chart": "Sales by hour",
+        "list": "Live orders",
+        "rows": [
+          "Table 04",
+          "Table 11",
+          "Takeaway"
+        ],
+        "menu": [
+          "Tables",
+          "Orders",
+          "Kitchen",
+          "Reports"
+        ]
+      },
+      "pos": {
+        "name": "Point of Sale",
+        "kpis": [
+          "Sales today",
+          "Receipts",
+          "Average basket"
+        ],
+        "chart": "Daily sales",
+        "list": "Recent receipts",
+        "rows": [
+          "Receipt 1042",
+          "Receipt 1041",
+          "Receipt 1040"
+        ],
+        "menu": [
+          "Sell",
+          "Products",
+          "Customers",
+          "Reports"
+        ]
+      },
+      "pharmacy": {
+        "name": "Pharmacy",
+        "kpis": [
+          "Sales today",
+          "Expiring soon",
+          "Suppliers due"
+        ],
+        "chart": "Dispensing trend",
+        "list": "Expiry watch",
+        "rows": [
+          "Batch A-204",
+          "Batch C-118",
+          "Batch D-077"
+        ],
+        "menu": [
+          "Sell",
+          "Batches",
+          "Suppliers",
+          "Reports"
+        ]
+      },
+      "ecommerce": {
+        "name": "E-Commerce",
+        "kpis": [
+          "Online sales",
+          "New orders",
+          "To deliver"
+        ],
+        "chart": "Store traffic",
+        "list": "Latest orders",
+        "rows": [
+          "Order 3021",
+          "Order 3020",
+          "Order 3019"
+        ],
+        "menu": [
+          "Orders",
+          "Catalogue",
+          "Delivery",
+          "Reports"
+        ]
+      },
+      "logistics": {
+        "name": "Logistics & Warehouse",
+        "kpis": [
+          "Shipments",
+          "In transit",
+          "Bins used"
+        ],
+        "chart": "Outbound volume",
+        "list": "Shipment status",
+        "rows": [
+          "SH-5521",
+          "SH-5520",
+          "SH-5519"
+        ],
+        "menu": [
+          "Shipments",
+          "Locations",
+          "Transfers",
+          "Reports"
+        ]
+      },
+      "inventory": {
+        "name": "Inventory",
+        "kpis": [
+          "Stock value",
+          "Items",
+          "Low stock"
+        ],
+        "chart": "Stock movement",
+        "list": "Reorder list",
+        "rows": [
+          "SKU 1108",
+          "SKU 2045",
+          "SKU 3310"
+        ],
+        "menu": [
+          "Items",
+          "Purchases",
+          "Counts",
+          "Reports"
+        ]
+      },
+      "custom": {
+        "name": "Custom Workspace",
+        "kpis": [
+          "Open tasks",
+          "Approvals",
+          "Completed"
+        ],
+        "chart": "Workflow progress",
+        "list": "Pending approvals",
+        "rows": [
+          "Request 88",
+          "Request 87",
+          "Request 86"
+        ],
+        "menu": [
+          "Workflows",
+          "Records",
+          "Approvals",
+          "Reports"
+        ]
+      },
+      "hr": {
+        "name": "HR Management",
+        "kpis": [
+          "Employees",
+          "Present today",
+          "Leave requests"
+        ],
+        "chart": "Attendance",
+        "list": "Leave approvals",
+        "rows": [
+          "Annual leave",
+          "Sick leave",
+          "Overtime"
+        ],
+        "menu": [
+          "People",
+          "Attendance",
+          "Payroll",
+          "Reports"
+        ]
+      },
+      "accounting": {
+        "name": "Accounting",
+        "kpis": [
+          "Income",
+          "Expenses",
+          "Receivables"
+        ],
+        "chart": "Cash flow",
+        "list": "Recent entries",
+        "rows": [
+          "Invoice 0451",
+          "Expense 0212",
+          "Payment 0180"
+        ],
+        "menu": [
+          "Journal",
+          "Invoices",
+          "Expenses",
+          "Reports"
+        ]
+      }
+    }
+  },
+  "solutions": {
+    "eyebrow": "Business Solutions",
+    "title": "One partner for every part of your operation",
+    "text": "Start with the system you need today and connect more as your business grows.",
+    "overview": "Product overview",
+    "supported": "Supported business types",
+    "related": "Related solutions",
+    "preview": "Software dashboard preview",
+    "previewText": "An illustrative layout. Your screens are designed around your own workflow.",
+    "disclaimer": "Features and scope are confirmed with you during requirement analysis.",
+    "faq": "Frequently asked questions",
+    "formTitle": "See it with your own process",
+    "formText": "Tell us about your business and pick a time. We will prepare the demonstration around it.",
+    "items": {
+      "exchange": {
+        "name": "Currency Exchange System",
+        "short": "Run counters, rates and cash balances with clear records for every transaction.",
+        "overview": "A system for money exchange businesses that keeps rates, transactions and cash drawers in one place, so counter staff work quickly and owners can check the day's position at any time.",
+        "business": [
+          "Money exchange counters",
+          "Multi-branch exchange businesses",
+          "Gold and exchange shops"
+        ],
+        "benefits": [
+          "Fewer calculation mistakes at the counter",
+          "A clear cash position for each currency",
+          "Every rate change and transaction is traceable"
+        ],
+        "faq": [
+          {
+            "q": "Can we set our own buy and sell rates?",
+            "a": "Yes. Authorised users set the rates, and the counter uses them for each transaction."
+          },
+          {
+            "q": "Which currencies are supported?",
+            "a": "USD and KHR are standard. Other currencies you trade can be added during setup."
+          },
+          {
+            "q": "Can a transaction be cancelled?",
+            "a": "Permission to cancel can be limited to supervisors, and the cancellation stays visible in the history."
+          },
+          {
+            "q": "Can the owner check from home?",
+            "a": "Yes, if the system is hosted online. Access is limited to authorised accounts."
+          },
+          {
+            "q": "Can we record customer identification?",
+            "a": "Fields for customer identification can be added to match the rules you must follow."
+          }
+        ],
+        "steps": [
+          {
+            "title": "Set today's rates",
+            "desc": "An authorised user enters buy and sell rates for each currency."
+          },
+          {
+            "title": "Serve the customer",
+            "desc": "Staff enter the amount; the system calculates what to pay and receive."
+          },
+          {
+            "title": "Record and print",
+            "desc": "The transaction is saved with its rate and a receipt is printed."
+          },
+          {
+            "title": "Close the day",
+            "desc": "Count each currency drawer and compare it with the system balance."
+          }
+        ],
+        "modules": [
+          {
+            "name": "Rates",
+            "items": [
+              "Buy and sell rates",
+              "Rate change history",
+              "Rate board for staff"
+            ]
+          },
+          {
+            "name": "Counter",
+            "items": [
+              "Quick calculation",
+              "Receipt printing",
+              "Customer records"
+            ]
+          },
+          {
+            "name": "Cash control",
+            "items": [
+              "Opening balances",
+              "Transfers between drawers",
+              "End-of-day reconciliation"
+            ]
+          },
+          {
+            "name": "Management",
+            "items": [
+              "Profit summary by currency",
+              "Branch comparison",
+              "Audit log"
+            ]
+          }
+        ]
+      },
+      "restaurant": {
+        "name": "Hotel & Restaurant Management",
+        "short": "Connect tables, kitchen, rooms and billing for smoother guest service.",
+        "overview": "Manage orders from table to kitchen, keep room bookings organised and close each day with accurate bills and stock usage.",
+        "business": [
+          "Restaurants and cafés",
+          "Hotels and guesthouses",
+          "Bars and food courts"
+        ],
+        "benefits": [
+          "Faster order flow between floor and kitchen",
+          "Accurate bills with fewer disputes",
+          "Better control of ingredient stock"
+        ],
+        "faq": [
+          {
+            "q": "Can we use it for a restaurant without rooms?",
+            "a": "Yes. Room booking is only included if your business needs it."
+          },
+          {
+            "q": "Can staff take orders on a phone or tablet?",
+            "a": "This can be included in the design. We confirm the devices with you first."
+          },
+          {
+            "q": "Can we have different menus for breakfast and dinner?",
+            "a": "Menus and prices can be organised by time or outlet during setup."
+          },
+          {
+            "q": "What happens if the internet is down?",
+            "a": "It depends on the setup. A local server can keep the restaurant working; we discuss this before building."
+          },
+          {
+            "q": "Can we add service charge and tax?",
+            "a": "Yes, using the rates your business applies."
+          }
+        ],
+        "steps": [
+          {
+            "title": "Seat or book",
+            "desc": "Assign a table, or record a room reservation and check the guest in."
+          },
+          {
+            "title": "Take the order",
+            "desc": "Staff choose items and notes; the order goes to the kitchen or bar."
+          },
+          {
+            "title": "Serve and update",
+            "desc": "The kitchen marks dishes ready and staff can add more items."
+          },
+          {
+            "title": "Bill and close",
+            "desc": "Combine or split the bill, take payment in USD or KHR and print it."
+          }
+        ],
+        "modules": [
+          {
+            "name": "Front of house",
+            "items": [
+              "Table map",
+              "Order taking",
+              "Split and merge bills"
+            ]
+          },
+          {
+            "name": "Kitchen",
+            "items": [
+              "Order tickets",
+              "Preparation status",
+              "Item notes"
+            ]
+          },
+          {
+            "name": "Rooms",
+            "items": [
+              "Booking calendar",
+              "Check-in and check-out",
+              "Room charges"
+            ]
+          },
+          {
+            "name": "Back office",
+            "items": [
+              "Ingredient stock",
+              "Supplier purchases",
+              "Daily sales reports"
+            ]
+          }
+        ]
+      },
+      "pos": {
+        "name": "POS & Retail Management",
+        "short": "Sell faster, track stock and understand your sales across every shop.",
+        "overview": "A point of sale and back office for retailers. Cashiers sell quickly with barcode scanning while owners follow stock, purchases and sales in one view.",
+        "business": [
+          "Mini marts and supermarkets",
+          "Fashion and electronics shops",
+          "Wholesale and retail chains"
+        ],
+        "benefits": [
+          "Shorter queues at checkout",
+          "Stock that updates with each sale",
+          "One view of performance across branches"
+        ],
+        "faq": [
+          {
+            "q": "Will it work with a barcode scanner and receipt printer?",
+            "a": "Common USB and network devices are supported. Please tell us your models so we can test them."
+          },
+          {
+            "q": "Can customers pay in USD and riel together?",
+            "a": "Mixed USD and KHR payment with change calculation can be set up for your counter."
+          },
+          {
+            "q": "Can each cashier have their own login?",
+            "a": "Yes. Sales are recorded against the user who made them."
+          },
+          {
+            "q": "Can we give member discounts?",
+            "a": "Discount and membership rules can be configured to your policy."
+          },
+          {
+            "q": "Can we print price labels?",
+            "a": "Barcode label printing can be included. Tell us your label printer model."
+          }
+        ],
+        "steps": [
+          {
+            "title": "Add your products",
+            "desc": "Import items with prices, barcodes and opening stock."
+          },
+          {
+            "title": "Sell at the counter",
+            "desc": "Scan or search, apply discounts and take USD, KHR or both."
+          },
+          {
+            "title": "Stock updates",
+            "desc": "Each sale and purchase changes the quantity for that branch."
+          },
+          {
+            "title": "Review results",
+            "desc": "Check sales by day, product, cashier and branch."
+          }
+        ],
+        "modules": [
+          {
+            "name": "Checkout",
+            "items": [
+              "Barcode scanning",
+              "Hold and resume sales",
+              "Returns"
+            ]
+          },
+          {
+            "name": "Products and stock",
+            "items": [
+              "Categories and variants",
+              "Stock in and out",
+              "Low stock alerts"
+            ]
+          },
+          {
+            "name": "People",
+            "items": [
+              "Customer history",
+              "Supplier records",
+              "Cashier permissions"
+            ]
+          },
+          {
+            "name": "Reporting",
+            "items": [
+              "Daily closing",
+              "Best-selling items",
+              "PDF and Excel export"
+            ]
+          }
+        ]
+      },
+      "pharmacy": {
+        "name": "Pharmacy & Medical Supplier Management",
+        "short": "Track batches, expiry dates and supplier orders with confidence.",
+        "overview": "Built for pharmacies and medical suppliers that must know what is in stock, which batch it came from and when it expires.",
+        "business": [
+          "Pharmacies",
+          "Medical equipment suppliers",
+          "Clinic dispensaries"
+        ],
+        "benefits": [
+          "Less waste from expired stock",
+          "Quick tracing of batches to suppliers",
+          "Clear purchasing decisions"
+        ],
+        "faq": [
+          {
+            "q": "Can it warn us before products expire?",
+            "a": "Yes. You choose how many days in advance an item is flagged."
+          },
+          {
+            "q": "Does it meet our regulatory requirements?",
+            "a": "Requirements differ by business. Share the rules you must follow and we will confirm what the system covers."
+          },
+          {
+            "q": "Can one medicine be sold by box, strip and tablet?",
+            "a": "Unit conversion can be set up for each product."
+          },
+          {
+            "q": "Can we block the sale of expired items?",
+            "a": "Yes, expired batches can be blocked at the counter."
+          },
+          {
+            "q": "Can we find who received a recalled batch?",
+            "a": "If customer details are recorded at sale time, the batch trace can list them."
+          }
+        ],
+        "steps": [
+          {
+            "title": "Receive stock",
+            "desc": "Record the supplier, batch number, expiry date and cost."
+          },
+          {
+            "title": "Dispense and sell",
+            "desc": "Scan the item; the system can suggest the batch that expires first."
+          },
+          {
+            "title": "Watch expiry",
+            "desc": "A list shows batches that are close to their expiry date."
+          },
+          {
+            "title": "Reorder",
+            "desc": "Use stock levels and sales history to prepare purchase orders."
+          }
+        ],
+        "modules": [
+          {
+            "name": "Batches",
+            "items": [
+              "Batch and expiry records",
+              "Early expiry warnings",
+              "Batch trace"
+            ]
+          },
+          {
+            "name": "Sales",
+            "items": [
+              "Counter sales",
+              "Customer records",
+              "Receipts"
+            ]
+          },
+          {
+            "name": "Purchasing",
+            "items": [
+              "Purchase orders",
+              "Supplier balances",
+              "Returns to supplier"
+            ]
+          },
+          {
+            "name": "Control",
+            "items": [
+              "Role permissions",
+              "Audit log",
+              "Stock reports"
+            ]
+          }
+        ]
+      },
+      "ecommerce": {
+        "name": "E-Commerce Solutions",
+        "short": "Sell online with a catalogue, orders and delivery tracking that stay in sync.",
+        "overview": "An online store and order back office that fits how customers in Cambodia browse, pay and receive goods.",
+        "business": [
+          "Retailers expanding online",
+          "Brands selling direct",
+          "Distributors taking business orders"
+        ],
+        "benefits": [
+          "Sell outside shop hours",
+          "One stock record for shop and online",
+          "Clear order status for staff and customers"
+        ],
+        "faq": [
+          {
+            "q": "Which payment methods can be connected?",
+            "a": "It depends on the providers you have accounts with. We review their integration options with you."
+          },
+          {
+            "q": "Can it connect to our existing POS?",
+            "a": "Usually yes, if the POS offers a way to exchange data. We check this during analysis."
+          },
+          {
+            "q": "Can customers pay on delivery?",
+            "a": "Yes, cash on delivery can be offered."
+          },
+          {
+            "q": "Will it work well on phones?",
+            "a": "The store is designed for mobile screens first."
+          },
+          {
+            "q": "Can we manage it without a developer?",
+            "a": "Staff manage products, prices and orders from an admin screen."
+          }
+        ],
+        "steps": [
+          {
+            "title": "Publish products",
+            "desc": "Add photos, descriptions, variants and prices."
+          },
+          {
+            "title": "Customer orders",
+            "desc": "Shoppers browse, add to cart and choose delivery and payment."
+          },
+          {
+            "title": "Prepare and deliver",
+            "desc": "Staff confirm, pack and assign each order."
+          },
+          {
+            "title": "Follow up",
+            "desc": "Track payment status, returns and repeat customers."
+          }
+        ],
+        "modules": [
+          {
+            "name": "Storefront",
+            "items": [
+              "Product search",
+              "Shopping cart",
+              "Khmer and English pages"
+            ]
+          },
+          {
+            "name": "Orders",
+            "items": [
+              "Order status",
+              "Customer notifications",
+              "Invoices"
+            ]
+          },
+          {
+            "name": "Catalogue",
+            "items": [
+              "Categories",
+              "Variants",
+              "Promotions"
+            ]
+          },
+          {
+            "name": "Operations",
+            "items": [
+              "Stock sync",
+              "Delivery assignment",
+              "Sales reports"
+            ]
+          }
+        ]
+      },
+      "logistics": {
+        "name": "Logistics & Warehouse Management",
+        "short": "Know where goods are, from receiving to storage to delivery.",
+        "overview": "Organise warehouse locations, record every movement and follow shipments so your team spends less time searching and confirming.",
+        "business": [
+          "Warehouses and distributors",
+          "Delivery and transport companies",
+          "Importers and wholesalers"
+        ],
+        "benefits": [
+          "Faster picking and dispatch",
+          "Fewer lost or mislabelled goods",
+          "Shipment status without phone calls"
+        ],
+        "faq": [
+          {
+            "q": "Can we manage more than one warehouse?",
+            "a": "Yes. Each location keeps its own stock and you can record transfers between them."
+          },
+          {
+            "q": "Do you support driver updates from mobile?",
+            "a": "A mobile view for drivers can be included in the project scope."
+          },
+          {
+            "q": "Can our customers see their shipment status?",
+            "a": "A customer tracking page can be included in the scope."
+          },
+          {
+            "q": "Can we label shelves with QR codes?",
+            "a": "Yes, location labels can be generated and scanned."
+          },
+          {
+            "q": "Can proof of delivery include a photo?",
+            "a": "A mobile view can capture a photo or signature if required."
+          }
+        ],
+        "steps": [
+          {
+            "title": "Receive",
+            "desc": "Check goods against the purchase or customer document."
+          },
+          {
+            "title": "Store",
+            "desc": "Assign each item to a zone, shelf or bin."
+          },
+          {
+            "title": "Pick and pack",
+            "desc": "Staff follow a pick list and confirm quantities by scanning."
+          },
+          {
+            "title": "Deliver",
+            "desc": "Create the shipment and update its status until it arrives."
+          }
+        ],
+        "modules": [
+          {
+            "name": "Warehouse",
+            "items": [
+              "Locations and bins",
+              "Receiving",
+              "Stock transfers"
+            ]
+          },
+          {
+            "name": "Dispatch",
+            "items": [
+              "Pick lists",
+              "Packing checks",
+              "Delivery notes"
+            ]
+          },
+          {
+            "name": "Transport",
+            "items": [
+              "Driver assignment",
+              "Shipment status",
+              "Proof of delivery"
+            ]
+          },
+          {
+            "name": "Insight",
+            "items": [
+              "Movement history",
+              "Ageing stock",
+              "Branch reports"
+            ]
+          }
+        ]
+      },
+      "inventory": {
+        "name": "Inventory Management",
+        "short": "Keep accurate stock levels and reorder before you run out.",
+        "overview": "A focused stock system for businesses that need accurate quantities, purchase history and alerts without a full ERP.",
+        "business": [
+          "Retail and wholesale stores",
+          "Workshops and manufacturers",
+          "Offices managing assets and supplies"
+        ],
+        "benefits": [
+          "Fewer stock-outs and overstocking",
+          "Faster stock counts",
+          "A record of who changed what"
+        ],
+        "faq": [
+          {
+            "q": "Can we import our current item list?",
+            "a": "Yes, from a spreadsheet. We help clean the data before importing."
+          },
+          {
+            "q": "Can it grow into a full business system?",
+            "a": "Sales, accounting and other modules can be added later."
+          },
+          {
+            "q": "Can we count one area at a time?",
+            "a": "Yes, counts can be done by location or category."
+          },
+          {
+            "q": "Who can adjust stock?",
+            "a": "Only the roles you allow, and every adjustment is logged."
+          },
+          {
+            "q": "Can one item have several suppliers?",
+            "a": "Yes, with a price history for each."
+          }
+        ],
+        "steps": [
+          {
+            "title": "List your items",
+            "desc": "Import names, units, codes and current quantities."
+          },
+          {
+            "title": "Record movements",
+            "desc": "Log purchases, issues, sales, transfers and adjustments."
+          },
+          {
+            "title": "Count and compare",
+            "desc": "Count physical stock and record the differences with reasons."
+          },
+          {
+            "title": "Reorder on time",
+            "desc": "Act on the low stock list before items run out."
+          }
+        ],
+        "modules": [
+          {
+            "name": "Items",
+            "items": [
+              "Units and categories",
+              "Barcodes",
+              "Item photos"
+            ]
+          },
+          {
+            "name": "Movements",
+            "items": [
+              "Stock in and out",
+              "Transfers",
+              "Adjustments"
+            ]
+          },
+          {
+            "name": "Purchasing",
+            "items": [
+              "Purchase orders",
+              "Supplier prices",
+              "Goods received"
+            ]
+          },
+          {
+            "name": "Reports",
+            "items": [
+              "Stock value",
+              "Movement history",
+              "Excel export"
+            ]
+          }
+        ]
+      },
+      "custom": {
+        "name": "Custom Software Development",
+        "short": "Software shaped around your process when packaged products do not fit.",
+        "overview": "We study how your team works, then design and build a system for it: internal tools, approvals, portals, HR, accounting workflows and more.",
+        "business": [
+          "Companies with unique workflows",
+          "Organisations replacing spreadsheets",
+          "Teams connecting several existing systems"
+        ],
+        "benefits": [
+          "Software that matches your process",
+          "Less duplicated data entry",
+          "Room to extend as needs change"
+        ],
+        "faq": [
+          {
+            "q": "How do we start if requirements are unclear?",
+            "a": "With a consultation. We map your current process and agree a first, small scope."
+          },
+          {
+            "q": "Who owns the source code?",
+            "a": "Ownership and licensing are written into the project agreement before development starts."
+          },
+          {
+            "q": "How is the price decided?",
+            "a": "We quote each agreed stage, so you know the cost before it starts."
+          },
+          {
+            "q": "Can you continue a system another team built?",
+            "a": "Often yes. We first review the code and documents and tell you the risks."
+          },
+          {
+            "q": "What if requirements change midway?",
+            "a": "Changes are written down with their effect on time and cost before we proceed."
+          }
+        ],
+        "steps": [
+          {
+            "title": "Understand",
+            "desc": "We sit with the people who do the work and map each step."
+          },
+          {
+            "title": "Design",
+            "desc": "You review clickable screens and correct them early."
+          },
+          {
+            "title": "Build in stages",
+            "desc": "The most valuable part is delivered first."
+          },
+          {
+            "title": "Improve",
+            "desc": "Real use shows what to adjust or add next."
+          }
+        ],
+        "modules": [
+          {
+            "name": "Workflows",
+            "items": [
+              "Requests and approvals",
+              "Status tracking",
+              "Reminders"
+            ]
+          },
+          {
+            "name": "Records",
+            "items": [
+              "Custom forms",
+              "Documents and attachments",
+              "Search and filters"
+            ]
+          },
+          {
+            "name": "Connections",
+            "items": [
+              "API integrations",
+              "Data import",
+              "Telegram messages"
+            ]
+          },
+          {
+            "name": "Administration",
+            "items": [
+              "Users and roles",
+              "Settings",
+              "Audit log"
+            ]
+          }
+        ]
+      }
+    },
+    "how": "How it works",
+    "modules": "Main modules"
+  },
+  "features": {
+    "dashboard": {
+      "title": "Dashboard and analytics",
+      "desc": "See today's key figures and trends at a glance."
+    },
+    "sales": {
+      "title": "Sales management",
+      "desc": "Record sales, discounts and returns accurately."
+    },
+    "purchases": {
+      "title": "Purchase management",
+      "desc": "Create purchase orders and record received goods."
+    },
+    "customers": {
+      "title": "Customer management",
+      "desc": "Keep customer details and transaction history."
+    },
+    "suppliers": {
+      "title": "Supplier management",
+      "desc": "Track suppliers, prices and balances."
+    },
+    "inventory": {
+      "title": "Inventory management",
+      "desc": "Stock levels that update with every movement."
+    },
+    "multiBranch": {
+      "title": "Multi-branch management",
+      "desc": "Manage several locations and compare them."
+    },
+    "multiCurrency": {
+      "title": "Multi-currency (USD and KHR)",
+      "desc": "Price, pay and report in both currencies."
+    },
+    "roles": {
+      "title": "User roles and permissions",
+      "desc": "Each person sees and does only what their job needs."
+    },
+    "receipts": {
+      "title": "Invoice and receipt printing",
+      "desc": "Print clear invoices in English or Khmer."
+    },
+    "barcode": {
+      "title": "Barcode and QR code",
+      "desc": "Scan to find, sell and count items."
+    },
+    "export": {
+      "title": "PDF and Excel export",
+      "desc": "Take your data to accountants and meetings."
+    },
+    "reports": {
+      "title": "Reports",
+      "desc": "Daily, monthly and custom period summaries."
+    },
+    "audit": {
+      "title": "Audit logs",
+      "desc": "Trace who changed what, and when."
+    },
+    "telegram": {
+      "title": "Telegram notifications",
+      "desc": "Alerts and summaries in the app your team already uses."
+    },
+    "exchangeRates": {
+      "title": "Rate board",
+      "desc": "Set buy and sell rates for every currency pair."
+    },
+    "exchangeTransactions": {
+      "title": "Exchange transactions",
+      "desc": "Calculate amounts and record each exchange."
+    },
+    "cashDrawer": {
+      "title": "Cash drawer balances",
+      "desc": "Open, close and reconcile cash by currency."
+    },
+    "tables": {
+      "title": "Tables and orders",
+      "desc": "Take, move, split and merge table orders."
+    },
+    "kitchen": {
+      "title": "Kitchen display",
+      "desc": "Send orders to the kitchen and track progress."
+    },
+    "roomBooking": {
+      "title": "Room booking",
+      "desc": "Reservations, check-in and check-out."
+    },
+    "expiry": {
+      "title": "Batch and expiry tracking",
+      "desc": "Flag items before they expire."
+    },
+    "catalog": {
+      "title": "Product catalogue",
+      "desc": "Products, variants, photos and prices."
+    },
+    "onlineOrders": {
+      "title": "Online orders",
+      "desc": "Follow each order from cart to completion."
+    },
+    "payments": {
+      "title": "Payment integration",
+      "desc": "Connect the payment providers you use."
+    },
+    "delivery": {
+      "title": "Delivery tracking",
+      "desc": "Assign deliveries and update their status."
+    },
+    "shipments": {
+      "title": "Shipment tracking",
+      "desc": "Know the status of every consignment."
+    },
+    "warehouseLocations": {
+      "title": "Warehouse locations",
+      "desc": "Zones, shelves and bins that are easy to find."
+    },
+    "stockAlerts": {
+      "title": "Low stock alerts",
+      "desc": "Reorder points that warn you in time."
+    },
+    "discovery": {
+      "title": "Process discovery",
+      "desc": "We map your work before designing screens."
+    },
+    "workflows": {
+      "title": "Workflows and approvals",
+      "desc": "Route requests to the right people."
+    },
+    "integrations": {
+      "title": "System integrations",
+      "desc": "Connect existing tools through APIs."
+    }
+  },
+  "about": {
+    "eyebrow": "About Brotherhood OpsTech",
+    "title": "Your Trusted Technology Partner",
+    "intro": "Brotherhood OpsTech is a Cambodian technology company specialising in business management systems, digital transformation and customised software. We help businesses replace manual work with systems their teams understand and use.",
+    "intro2": "We start by listening. Every business counts money, stock and time a little differently, and good software respects that.",
+    "mission": "Our mission",
+    "missionText": "To simplify daily operations for businesses in Cambodia with dependable, easy-to-use software and honest, responsive support.",
+    "vision": "Our vision",
+    "visionText": "To be a technology partner that Cambodian businesses trust as they grow into a connected digital economy.",
+    "valuesTitle": "Our core values",
+    "values": {
+      "innovation": {
+        "title": "Innovation",
+        "desc": "We look for simpler, smarter ways to solve real problems."
+      },
+      "reliability": {
+        "title": "Reliability",
+        "desc": "We build carefully and keep our commitments."
+      },
+      "collaboration": {
+        "title": "Collaboration",
+        "desc": "We design together with the people who will use the system."
+      },
+      "commitment": {
+        "title": "Customer Commitment",
+        "desc": "Your operation running well is how we measure our work."
+      },
+      "growing": {
+        "title": "Growing Together",
+        "desc": "Our partnership continues after launch, as your business changes."
+      }
+    },
+    "slogan": "Your Business. Smarter. Stronger. Connected.",
+    "storyTitle": "Why we do this",
+    "story": [
+      "Many businesses still run on notebooks, chat messages and separate spreadsheets. It works until there are more customers, more staff or another branch. Then figures stop matching and owners spend their evenings checking instead of planning.",
+      "Brotherhood OpsTech exists to close that gap with software that fits local habits: two currencies, two languages, Telegram for daily communication and staff with different levels of computer experience."
+    ],
+    "wayTitle": "How we work with you",
+    "way": [
+      {
+        "title": "Listen before proposing",
+        "desc": "We look at how work is done today before suggesting any screen or feature."
+      },
+      {
+        "title": "Agree in writing",
+        "desc": "Scope, price, schedule and ownership are written down before development starts."
+      },
+      {
+        "title": "Show progress early",
+        "desc": "You see working parts during development, not only at the end."
+      },
+      {
+        "title": "Stay after launch",
+        "desc": "Training, fixes and improvements are part of the relationship."
+      }
+    ],
+    "helpTitle": "Who we help",
+    "helpText": "Choose your kind of business to see the system for it."
+  },
+  "services": {
+    "eyebrow": "Our Services",
+    "title": "From first idea to long-term support",
+    "text": "One team to plan, build, connect and maintain your technology.",
+    "enquire": "Talk about this service",
+    "items": {
+      "customSoftware": {
+        "title": "Custom Software Development",
+        "desc": "Systems designed around your rules, roles and reports.",
+        "details": "We design a system around the way your business already works: your approval steps, your document numbers, your reports. It can start as one module and grow over time.",
+        "includes": [
+          "Requirement document and agreed scope",
+          "Screen designs you approve first",
+          "The working system with user roles",
+          "User guide and staff training"
+        ]
+      },
+      "web": {
+        "title": "Website Development",
+        "desc": "Fast, responsive company websites and web portals.",
+        "details": "Company websites, product catalogues and web portals that load quickly, work on phones and are easy to keep up to date in Khmer and English.",
+        "includes": [
+          "Page structure and visual design",
+          "Responsive build for all screen sizes",
+          "Contact forms and basic search engine setup",
+          "Guidance on updating your content"
+        ]
+      },
+      "mobile": {
+        "title": "Mobile Application Development",
+        "desc": "Apps for staff and customers on iOS and Android.",
+        "details": "Apps for your team in the field or for your customers, connected to the same data as your office system so nothing is typed twice.",
+        "includes": [
+          "User journeys and app screen designs",
+          "Android and iOS builds",
+          "Connection to your system through an API",
+          "Help with app store submission"
+        ]
+      },
+      "erp": {
+        "title": "ERP System Implementation",
+        "desc": "Bring sales, stock, purchasing and finance together.",
+        "details": "We bring sales, purchasing, stock and finance into one system, introduced in stages so your daily work is not interrupted.",
+        "includes": [
+          "Review of current processes",
+          "Module setup and configuration",
+          "Data cleaning and import",
+          "Staged go-live and user training"
+        ]
+      },
+      "automation": {
+        "title": "Business Process Automation",
+        "desc": "Remove repetitive entry, approvals and manual reporting.",
+        "details": "We find the tasks your staff repeat every day, such as copying figures or chasing approvals, and let the system do them.",
+        "includes": [
+          "Map of the current manual steps",
+          "Automated approvals and reminders",
+          "Scheduled reports sent to email or Telegram",
+          "A record of each automated action"
+        ]
+      },
+      "api": {
+        "title": "API Integration",
+        "desc": "Connect payments, messaging and existing systems.",
+        "details": "We connect systems that do not yet talk to each other, such as your website, POS, payment provider and messaging apps.",
+        "includes": [
+          "Check of what each system allows",
+          "Secure connection and data mapping",
+          "Error handling and retry rules",
+          "Technical documentation"
+        ]
+      },
+      "cloud": {
+        "title": "Cloud Solutions",
+        "desc": "Hosting, backups and access from any location.",
+        "details": "We help you run your system online safely, with access control and backups, so authorised staff can work from any location.",
+        "includes": [
+          "Hosting plan that fits your budget",
+          "Server setup and encrypted access",
+          "Scheduled backups and restore test",
+          "Monitoring and handover notes"
+        ]
+      },
+      "consulting": {
+        "title": "IT Consulting",
+        "desc": "Practical advice before you invest in technology.",
+        "details": "Honest advice before you spend: what to computerise first, whether to buy or build, and what it will take from your team.",
+        "includes": [
+          "Review of your current tools",
+          "Priority list with reasons",
+          "Options with trade-offs",
+          "A practical step-by-step plan"
+        ]
+      },
+      "support": {
+        "title": "System Maintenance & Support",
+        "desc": "Updates, fixes and help when your team needs it.",
+        "details": "After launch we keep the system healthy and adjust it as your business changes. Hours and response times are written in your agreement.",
+        "includes": [
+          "Bug fixes",
+          "Security and software updates",
+          "Backup checks",
+          "Small improvements by request"
+        ]
+      }
+    },
+    "includes": "What you get"
+  },
+  "featured": {
+    "eyebrow": "Featured Software",
+    "title": "Preview the systems we build",
+    "text": "Switch between tabs to explore illustrative dashboards.",
+    "tabsLabel": "Software previews",
+    "tabs": {
+      "pos": {
+        "name": "POS System",
+        "features": [
+          "Barcode selling",
+          "Receipt printing",
+          "Shift and cash summary"
+        ],
+        "benefits": [
+          "Faster checkout",
+          "Daily sales you can trust"
+        ]
+      },
+      "inventory": {
+        "name": "Inventory System",
+        "features": [
+          "Stock in and out",
+          "Low stock alerts",
+          "Stock counts"
+        ],
+        "benefits": [
+          "Less money tied up in stock",
+          "Fewer missed sales"
+        ]
+      },
+      "hr": {
+        "name": "HR Management",
+        "features": [
+          "Employee records",
+          "Attendance and leave",
+          "Payroll preparation"
+        ],
+        "benefits": [
+          "Less paperwork",
+          "Clear approvals"
+        ]
+      },
+      "accounting": {
+        "name": "Accounting System",
+        "features": [
+          "Income and expenses",
+          "Invoices and receivables",
+          "Financial summaries"
+        ],
+        "benefits": [
+          "Know your cash flow",
+          "Easier month-end"
+        ]
+      },
+      "exchange": {
+        "name": "Currency Exchange",
+        "features": [
+          "Rate management",
+          "Transaction records",
+          "Cash balances"
+        ],
+        "benefits": [
+          "Accurate counter work",
+          "Traceable history"
+        ]
+      },
+      "restaurant": {
+        "name": "Restaurant Management",
+        "features": [
+          "Table ordering",
+          "Kitchen tickets",
+          "Split bills"
+        ],
+        "benefits": [
+          "Smoother service",
+          "Better food cost control"
+        ]
+      }
+    }
+  },
+  "why": {
+    "eyebrow": "Why Choose Us",
+    "title": "Built for how Cambodian businesses work",
+    "items": {
+      "customized": {
+        "title": "Customized Solutions",
+        "desc": "Configured and extended to match your process."
+      },
+      "friendly": {
+        "title": "User-Friendly Systems",
+        "desc": "Clear screens your staff can learn quickly."
+      },
+      "secure": {
+        "title": "Secure and Reliable Architecture",
+        "desc": "Access control, backups and careful engineering."
+      },
+      "scalable": {
+        "title": "Scalable Technology",
+        "desc": "Add users, branches and modules as you grow."
+      },
+      "local": {
+        "title": "Local Business Understanding",
+        "desc": "Designed with local payment and working habits in mind."
+      },
+      "support": {
+        "title": "Dedicated Technical Support",
+        "desc": "A direct team to contact after launch."
+      },
+      "language": {
+        "title": "English and Khmer",
+        "desc": "Interfaces and documents in the language your team prefers."
+      },
+      "currency": {
+        "title": "Multi-Currency (USD and KHR)",
+        "desc": "Handle dollars and riel side by side."
+      }
+    }
+  },
+  "process": {
+    "eyebrow": "Development Process",
+    "title": "A clear path from conversation to daily use",
+    "text": "Select a step to see what happens.",
+    "steps": {
+      "consultation": {
+        "title": "Consultation",
+        "desc": "We learn about your business, goals and current problems.",
+        "weDo": [
+          "Discuss goals and problems",
+          "Visit or meet online",
+          "Suggest a starting point"
+        ],
+        "youPrepare": [
+          "A short description of your business",
+          "The problems that cost you most"
+        ],
+        "youReceive": [
+          "Summary of needs",
+          "Recommended next step"
+        ]
+      },
+      "analysis": {
+        "title": "Requirement Analysis",
+        "desc": "We document workflows, users and priorities, then agree the scope.",
+        "weDo": [
+          "Map workflows and user roles",
+          "List features by priority"
+        ],
+        "youPrepare": [
+          "Sample invoices, forms and reports",
+          "Time with the people who do the work"
+        ],
+        "youReceive": [
+          "Requirement document",
+          "Quotation and schedule"
+        ]
+      },
+      "design": {
+        "title": "UI/UX Design",
+        "desc": "You review screen designs before we write the system.",
+        "weDo": [
+          "Draw screen layouts",
+          "Revise with your feedback"
+        ],
+        "youPrepare": [
+          "Logo and document formats",
+          "Feedback from key users"
+        ],
+        "youReceive": [
+          "Approved screen designs"
+        ]
+      },
+      "development": {
+        "title": "Development",
+        "desc": "We build in stages and show you progress for feedback.",
+        "weDo": [
+          "Build in stages",
+          "Demonstrate progress"
+        ],
+        "youPrepare": [
+          "Answers to open questions",
+          "Data for testing"
+        ],
+        "youReceive": [
+          "Working versions to try"
+        ]
+      },
+      "testing": {
+        "title": "Testing",
+        "desc": "We test with realistic cases, together with your key users.",
+        "weDo": [
+          "Test with realistic cases",
+          "Fix the issues found"
+        ],
+        "youPrepare": [
+          "Users to try daily tasks"
+        ],
+        "youReceive": [
+          "Test results",
+          "A version ready to launch"
+        ]
+      },
+      "deployment": {
+        "title": "Deployment",
+        "desc": "We set up hosting or devices, move data and go live.",
+        "weDo": [
+          "Set up hosting or devices",
+          "Import your data"
+        ],
+        "youPrepare": [
+          "Devices and internet",
+          "Final data files"
+        ],
+        "youReceive": [
+          "The live system",
+          "Administrator accounts"
+        ]
+      },
+      "training": {
+        "title": "Training",
+        "desc": "Your staff practise on their own daily tasks.",
+        "weDo": [
+          "Train by role",
+          "Practise real tasks"
+        ],
+        "youPrepare": [
+          "Staff time",
+          "A person to lead internally"
+        ],
+        "youReceive": [
+          "User guide",
+          "Confident users"
+        ]
+      },
+      "maintenance": {
+        "title": "Maintenance & Support",
+        "desc": "We fix issues, apply updates and plan improvements.",
+        "weDo": [
+          "Answer support requests",
+          "Apply updates"
+        ],
+        "youPrepare": [
+          "Reports of problems and ideas"
+        ],
+        "youReceive": [
+          "Fixes and improvements",
+          "A plan for the next stage"
+        ]
+      }
+    },
+    "weDo": "What we do",
+    "youPrepare": "What you prepare",
+    "youReceive": "What you receive"
+  },
+  "portfolio": {
+    "eyebrow": "Portfolio",
+    "title": "What we can build for you",
+    "filter": "Filter projects",
+    "sample": "Sample project",
+    "sampleNotice": "These are sample projects that illustrate our capabilities. They are not client work.",
+    "industry": "Industry",
+    "stack": "Technology stack",
+    "empty": "No projects in this category yet.",
+    "cta": "Discuss a similar project",
+    "categories": {
+      "all": "All Projects",
+      "web": "Web Applications",
+      "mobile": "Mobile Applications",
+      "business": "Business Systems",
+      "ecommerce": "E-Commerce",
+      "custom": "Custom Solutions"
+    },
+    "items": {
+      "retail": {
+        "name": "Multi-branch Retail POS",
+        "industry": "Retail",
+        "desc": "A sample point of sale with shared stock and branch reports.",
+        "problem": "A shop with several branches cannot see current stock without phoning each one.",
+        "solution": "One point of sale with shared stock and reports per branch.",
+        "features": [
+          "Barcode selling",
+          "Transfers between branches",
+          "Daily closing report",
+          "USD and KHR payment"
+        ]
+      },
+      "restaurant": {
+        "name": "Table Ordering App",
+        "industry": "Food and beverage",
+        "desc": "A sample mobile app for waiters to send orders to the kitchen.",
+        "problem": "Paper orders get lost or misread between the table and the kitchen.",
+        "solution": "Waiters send orders from a phone and the kitchen sees them at once.",
+        "features": [
+          "Table map",
+          "Kitchen screen",
+          "Item notes",
+          "Split bills"
+        ]
+      },
+      "store": {
+        "name": "Online Store with Delivery",
+        "industry": "E-commerce",
+        "desc": "A sample storefront with order management and delivery status.",
+        "problem": "Orders arrive by chat message and are hard to follow up.",
+        "solution": "An online store where each order has a clear status until delivery.",
+        "features": [
+          "Product catalogue",
+          "Shopping cart",
+          "Delivery status",
+          "Order dashboard"
+        ]
+      },
+      "warehouse": {
+        "name": "Warehouse Web Portal",
+        "industry": "Logistics",
+        "desc": "A sample portal for receiving, locations and dispatch.",
+        "problem": "Staff spend time searching for goods and checking what has left.",
+        "solution": "A web portal that records each location and movement.",
+        "features": [
+          "Bin locations",
+          "Receiving and picking",
+          "QR labels",
+          "Movement history"
+        ]
+      },
+      "school": {
+        "name": "School Administration System",
+        "industry": "Education",
+        "desc": "A sample custom system for enrolment, fees and attendance.",
+        "problem": "Enrolment, fees and attendance are kept in separate files.",
+        "solution": "One record per student that links all three.",
+        "features": [
+          "Enrolment forms",
+          "Fee tracking",
+          "Attendance",
+          "Printable receipts"
+        ]
+      },
+      "field": {
+        "name": "Field Service App",
+        "industry": "Maintenance services",
+        "desc": "A sample app for job assignment and on-site reports.",
+        "problem": "The office does not know which job each technician is on.",
+        "solution": "Jobs are assigned on a phone and reported from the site.",
+        "features": [
+          "Job assignment",
+          "Status updates",
+          "Photo reports",
+          "Service history"
+        ]
+      }
+    },
+    "problem": "The problem",
+    "solution": "The approach",
+    "features": "Main features"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Common questions",
+    "text": "Still unsure about something? Ask us directly.",
+    "items": {
+      "cost": {
+        "q": "How much does development cost?",
+        "a": "Cost depends on features, users, integrations and data migration. After a consultation we send a written quotation for an agreed scope."
+      },
+      "timeline": {
+        "q": "How long does a project take?",
+        "a": "A configured system takes less time than a fully custom one. We give a schedule with milestones once the requirements are clear."
+      },
+      "customization": {
+        "q": "Can the system be customised?",
+        "a": "Yes. Screens, reports, roles and workflows can be adapted. Larger changes are quoted before work starts."
+      },
+      "support": {
+        "q": "What technical support do you provide?",
+        "a": "Support channels, hours and response expectations are set out in your support agreement."
+      },
+      "security": {
+        "q": "How do you protect our data?",
+        "a": "We use role-based access, encrypted connections and backups. Specific security needs are agreed for each project."
+      },
+      "training": {
+        "q": "Do you train our staff?",
+        "a": "Yes. Training is part of the delivery process, in English or Khmer."
+      },
+      "hosting": {
+        "q": "Where is the system hosted?",
+        "a": "Cloud or on your own premises, depending on your internet, budget and policies. We explain the trade-offs first."
+      },
+      "payment": {
+        "q": "What are the payment terms?",
+        "a": "Payment is usually split across project milestones. Exact terms are written in the quotation and agreement."
+      }
+    }
+  },
+  "cta": {
+    "title": "Ready to Transform Your Business?",
+    "text": "Tell us what slows your team down. We will show you what software can do about it.",
+    "talk": "Let's Talk",
+    "demo": "Schedule a Free Demo"
+  },
+  "forms": {
+    "fullName": "Full Name",
+    "companyName": "Company Name",
+    "phone": "Phone Number",
+    "email": "Email Address",
+    "telegram": "Telegram Username",
+    "solution": "Interested Solution",
+    "selectSolution": "Select Solution",
+    "budget": "Estimated Budget",
+    "message": "Message",
+    "date": "Preferred Date",
+    "time": "Preferred Time",
+    "requirements": "Additional Requirements",
+    "choose": "Choose an option",
+    "other": "Other / not sure yet",
+    "optional": "optional",
+    "submit": "Submit",
+    "submitDemo": "Request Demo",
+    "sending": "Sending…",
+    "successTitle": "Thank you",
+    "successContact": "Your message has been sent. We will contact you soon.",
+    "successDemo": "Your demo request has been sent. We will contact you to confirm the time.",
+    "another": "Send another",
+    "privacy": "We use these details only to respond to your request.",
+    "budgets": {
+      "undecided": "Not decided yet",
+      "under2k": "Under $2,000",
+      "2to5k": "$2,000 – $5,000",
+      "5to15k": "$5,000 – $15,000",
+      "over15k": "Over $15,000"
+    },
+    "errors": {
+      "required": "This field is required.",
+      "tooLong": "This is too long.",
+      "phone": "Enter a valid phone number.",
+      "email": "Enter a valid email address.",
+      "telegram": "Use 5–32 letters, numbers or underscores.",
+      "messageShort": "Please write at least 10 characters.",
+      "pastDate": "Choose today or a later date.",
+      "invalid": "Some information was not accepted. Please check the form.",
+      "rateLimited": "Too many attempts. Please wait a few minutes.",
+      "delivery": "We could not deliver your message. Please try again shortly.",
+      "notConfigured": "Online submission is not available yet. Please reach us another way.",
+      "network": "Network problem. Check your connection and try again."
+    }
+  },
+  "contactPage": {
+    "title": "Let's talk about your business",
+    "text": "Share what you need and we will get back to you.",
+    "info": "Contact information",
+    "address": "Location",
+    "map": "Map",
+    "mapTitle": "Map showing {place}"
+  },
+  "demoPage": {
+    "title": "Request a free demo",
+    "text": "Choose a solution and a time that suits you.",
+    "modalTitle": "Request a demo"
+  },
+  "insights": {
+    "eyebrow": "Insights",
+    "title": "Practical notes on business software",
+    "read": "Read article",
+    "minutes": "{count} min read",
+    "back": "All insights",
+    "items": {
+      "choosing": {
+        "title": "How to choose business software without regret",
+        "excerpt": "Five questions to answer before you compare any product.",
+        "body": [
+          "Start with the problem, not the product. Write down the three tasks that cost your team the most time or cause the most mistakes. A system that does not improve them is not the right one, however many features it lists.",
+          "Next, list who will use it and on which device. A cashier, a stock keeper and an owner need very different screens. Ask to see each of those journeys in the demonstration, using examples from your own business.",
+          "Then ask about your data. How will existing records get in, and how can you get them out later? Export to Excel or PDF is a basic protection for you.",
+          "Finally, ask what happens after launch: who answers when something breaks, how updates are delivered and what is charged. Get these answers in writing before you decide."
+        ]
+      },
+      "currency": {
+        "title": "Handling USD and riel cleanly in one system",
+        "excerpt": "Small rounding rules make a big difference at the counter.",
+        "body": [
+          "Many businesses in Cambodia take dollars and riel in the same sale. Problems appear when the exchange rate and the rounding rule live only in the cashier's head.",
+          "A system should store the rate used on each transaction, not only today's rate. That way an old receipt still adds up when you review it later.",
+          "Decide how riel change is rounded, apply it the same way everywhere and show it on the receipt. Then reconcile each currency separately when you close the day."
+        ]
+      },
+      "spreadsheets": {
+        "title": "Signs you have outgrown spreadsheets",
+        "excerpt": "When a flexible tool starts to cost more than it saves.",
+        "body": [
+          "Spreadsheets are a good start. They become risky when several people edit copies of the same file and nobody is sure which one is current.",
+          "Other signs: stock counts never match, month-end takes days of copying, and only one person understands the formulas.",
+          "You do not need to replace everything at once. Move the most painful process first, run it alongside the old method for a short period, then expand."
+        ]
+      }
+    }
+  },
+  "footer": {
+    "about": "Operational software solutions that help Cambodian businesses work smarter.",
+    "quick": "Quick links",
+    "services": "Our services",
+    "solutions": "Business solutions",
+    "contact": "Contact",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "updated": "Last updated: December 2026",
+    "sections": [
+      {
+        "h": "Information we collect",
+        "p": "When you use our contact or demo forms we collect the details you enter, such as your name, company, phone number, email address, Telegram username and message."
+      },
+      {
+        "h": "How we use it",
+        "p": "We use these details to reply to you, arrange demonstrations and prepare proposals. We do not sell your information."
+      },
+      {
+        "h": "Service providers",
+        "p": "Submissions may be delivered to our team through Telegram and an email delivery service. The website is served by our hosting provider, and the contact page embeds Google Maps, which applies its own privacy policy."
+      },
+      {
+        "h": "Retention and your choices",
+        "p": "We keep enquiries only as long as needed for the business conversation. You may ask us to access, correct or delete your information using the details on our contact page."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms & Conditions",
+    "updated": "Last updated: December 2026",
+    "sections": [
+      {
+        "h": "Use of this website",
+        "p": "This website provides general information about our products and services. Please use it lawfully and do not attempt to disrupt it."
+      },
+      {
+        "h": "Information and samples",
+        "p": "Dashboard previews and sample projects are illustrations. They are not an offer or a guarantee of specific features, prices or results."
+      },
+      {
+        "h": "Projects and services",
+        "p": "Scope, price, schedule, ownership and support are defined in a separate written agreement for each engagement."
+      },
+      {
+        "h": "Intellectual property",
+        "p": "The Brotherhood OpsTech name, logo and website content belong to Brotherhood OpsTech and may not be reused without permission."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for has moved or does not exist.",
+    "home": "Back to home"
+  }
+}
