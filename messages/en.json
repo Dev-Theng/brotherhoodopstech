@@ -1836,7 +1836,7 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "updated": "Last updated: December 2026",
+    "updated": "Last updated: January 2027",
     "sections": [
       {
         "h": "Information we collect",
@@ -1849,6 +1849,10 @@
       {
         "h": "Service providers",
         "p": "Submissions may be delivered to our team through Telegram and an email delivery service. The website is served by our hosting provider, and the contact page embeds Google Maps, which applies its own privacy policy."
+      },
+      {
+        "h": "Cookies and technical data",
+        "p": "We use a cookie to remember your language, and your browser stores your light or dark theme choice. We use your IP address to limit spam, and our hosting provider may record it in server logs. We do not use advertising or analytics trackers."
       },
       {
         "h": "Retention and your choices",
