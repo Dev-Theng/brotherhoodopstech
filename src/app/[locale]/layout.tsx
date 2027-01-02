@@ -5,6 +5,7 @@ import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { ReactNode } from "react";
 import { DemoProvider } from "@/components/forms/demo-dialog";
+import { ExtensionCleanup } from "@/components/layout/extension-cleanup";
 import { FloatingActions } from "@/components/layout/floating-actions";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
@@ -53,6 +54,7 @@ export default async function LocaleLayout({ children, params }: Props) {
     <html lang={locale} data-scroll-behavior="smooth" className={`${jakarta.variable} ${khmer.variable}`} suppressHydrationWarning>
       {/* Extensions (Grammarly, password managers) add attributes to <body> before hydration. */}
       <body suppressHydrationWarning>
+        <ExtensionCleanup />
         {/* Scroll-reveal content must stay readable without JavaScript. */}
         <noscript><style>{"[data-reveal]{opacity:1!important;transform:none!important}"}</style></noscript>
         <NextIntlClientProvider>

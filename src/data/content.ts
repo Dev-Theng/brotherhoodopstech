@@ -48,13 +48,15 @@ export const processSteps = [
   { key: "maintenance", icon: LifeBuoy },
 ] as const;
 
+// Commented-out tabs are hidden on the home page. Uncomment a line to show it again.
 export const featuredTabs: { key: string; dashboard: DashboardVariant; solution: string }[] = [
   { key: "pos", dashboard: "pos", solution: "pos-retail" },
-  { key: "inventory", dashboard: "inventory", solution: "inventory-management" },
-  { key: "hr", dashboard: "hr", solution: "custom-software" },
+  // { key: "inventory", dashboard: "inventory", solution: "inventory-management" },
+  // { key: "hr", dashboard: "hr", solution: "custom-software" },
   { key: "accounting", dashboard: "accounting", solution: "custom-software" },
   { key: "exchange", dashboard: "exchange", solution: "currency-exchange" },
   { key: "restaurant", dashboard: "restaurant", solution: "hotel-restaurant" },
+  { key: "custom", dashboard: "custom", solution: "custom-software" },
 ];
 
 export const faqKeys = ["cost", "timeline", "customization", "support", "security", "training", "hosting", "payment"] as const;

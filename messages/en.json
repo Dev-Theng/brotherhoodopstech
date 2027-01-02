@@ -1405,6 +1405,18 @@
           "Smoother service",
           "Better food cost control"
         ]
+      },
+      "custom": {
+        "name": "Custom Solution",
+        "features": [
+          "Your own workflows",
+          "Requests and approvals",
+          "Connects to your existing tools"
+        ],
+        "benefits": [
+          "Fits the way you work",
+          "Grows with your business"
+        ]
       }
     }
   },
