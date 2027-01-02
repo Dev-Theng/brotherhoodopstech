@@ -14,8 +14,8 @@ export const company = {
 
   contact: {
     // The first entry of each list is the primary one.
-    emails: ["brotherhoodopstech@gmail.com", "seaklenglor@gmail.com"],
-    phones: ["+855 86 772 562", "+855 12 772 562"],
+    emails: ["brotherhoodopstech@gmail.com"],
+    phones: ["+855 86 772 562"],
     telegram: "", // username only, without @
     whatsapp: "", // digits with country code, e.g. "85512345678"
     address: "", // street address; "Cambodia" is shown while empty
